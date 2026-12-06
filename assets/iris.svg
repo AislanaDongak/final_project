@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" fill="none">
+  <rect width="320" height="420" fill="none"/>
+  <path d="M156 405C164 352 163 293 160 244" stroke="#3A6A4C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M160 257C135 230 111 224 90 226C103 248 125 268 152 280" fill="#6D8F67" stroke="#2F5C47" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M160 292C185 276 209 269 232 272C219 294 196 313 168 319" fill="#7AA06F" stroke="#2F5C47" stroke-width="6" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <path d="M159 115C143 80 132 61 108 42C101 72 105 102 127 132C139 149 149 159 159 168C169 159 179 149 191 132C213 102 217 72 210 42C186 61 175 80 159 115Z" fill="#8F84D2" stroke="#334770" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M159 118C150 88 141 69 122 51C120 78 125 101 141 123C146 130 152 139 159 145C166 139 172 130 177 123C193 101 198 78 196 51C177 69 168 88 159 118Z" fill="#B5A5EE" opacity="0.7"/>
+    <path d="M159 170C132 145 113 138 82 138C95 165 116 183 145 194C150 196 154 198 159 199C164 198 168 196 173 194C202 183 223 165 236 138C205 138 186 145 159 170Z" fill="#7266BC" stroke="#334770" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M159 206C135 203 115 210 95 229C118 238 139 239 159 227C179 239 200 238 223 229C203 210 183 203 159 206Z" fill="#8E80D6" stroke="#334770" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M159 170C185 145 204 138 235 138C223 165 201 183 173 194C168 196 164 198 159 199" fill="#7266BC" stroke="#334770" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M142 195C148 191 154 189 160 188C166 189 172 191 178 195" stroke="#EFD46A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M151 188C148 201 143 213 136 224" stroke="#EFD46A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M160 188C160 205 160 218 160 231" stroke="#EFD46A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M169 188C172 201 177 213 184 224" stroke="#EFD46A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="54" y="28" width="210" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="10" dy="14" stdDeviation="8" flood-color="#233B4F" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+</svg>
